@@ -1,0 +1,7 @@
+ERAS:
+	Guerras clon:
+		República Galáctica vs Separatistas
+	Guerra Civil Galáctica:
+		Imperio Galáctico vs Alianza Rebelde
+	Guerra Civil Galáctica II:
+		Primera Orden vs Resistencia
